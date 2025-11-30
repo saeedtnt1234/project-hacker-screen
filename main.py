@@ -11,7 +11,7 @@ from getpass import getpass
 
 class HackerTerminal:
     def __init__(self):
-        self.hacker_password = "1337"
+        self.hacker_password = "saeedtnt"
         self.logged_in = False
         self.session_ip = ".".join(str(random.randint(1, 255)) for _ in range(4))
         self.session_id = random.randint(100000, 999999)
